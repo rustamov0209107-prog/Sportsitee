@@ -1,0 +1,32 @@
+
+h1{
+display: flex;
+align-items: center;
+gap: 12px;
+
+}
+
+
+
+h1::after{
+content:"1"; 
+display:inline-block ;
+width: 35px;
+height: 35px;
+/* background-color: red; */
+background-image:https://ru.pinterest.com/pin/579908889539960506/ ;
+
+
+
+transition: 0,3s;
+
+
+/* /
+}
+
+h1:hover::after{
+content: "2";
+background-color: green;
+
+}
+

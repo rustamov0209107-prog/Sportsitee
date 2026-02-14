@@ -1,0 +1,25 @@
+a {
+  text-decoration: none;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dars {
+  width: 600px;
+  height: 600px;
+  border: 5px solid;
+  /*      
+    background: linear-gradient(yellow, red, ); */
+  background-image: url("https://i.pinimg.com/originals/65/43/d2/6543d200a3b8c2e5921802699a2c8870.jpg");
+
+  background-repeat: no-repeat;
+
+  background-position: center;
+  background-size: 300px;
+  background-position: right 100px bottom 50px;
+}

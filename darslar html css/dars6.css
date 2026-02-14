@@ -1,0 +1,67 @@
+/* 
+ a:visited{
+    color: brown;
+} */
+
+
+
+a{
+cursor: crosshair;
+color: aqua;
+}
+
+/* a:hover {
+    opacity: 0,2;
+} */
+
+
+a:active {
+color: rgb(0, 217, 255);
+
+}
+
+
+
+a:focus{
+outline-color: rgb(25, 0, 255);
+}
+
+/* input{
+    border:  none;
+}  */
+
+
+ */
+
+
+
+ /* h1:hover{
+    color: red;
+
+
+}
+
+h1:active{
+    color: green;
+} */
+
+ 
+/* h1{
+    color: blue;
+} 
+
+
+
+h1::before{
+content: "1 yozuvdi oldiga yozish";
+
+}
+
+h1::after{
+    content: "2 yozuvdi orqasiga yozish";
+}
+
+
+
+
+
